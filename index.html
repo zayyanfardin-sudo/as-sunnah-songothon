@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>আস সুন্নাহ সংগঠন</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f4;color:#173a2b;font-family:Arial,sans-serif}
+header{background:linear-gradient(135deg,#063c2b,#08764e);color:white;padding:28px 20px 55px;border-radius:0 0 30px 30px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:23px;font-weight:bold}
+.sub{font-size:12px;margin-top:8px;color:#d3e8dc}
+.profile{background:#ffffff25;padding:12px;border-radius:50%}
+.container{max-width:950px;margin:auto;padding:18px}
+.welcome{background:white;padding:22px;border-radius:20px;margin-top:-35px;box-shadow:0 8px 25px #123b2510}
+.welcome h2{margin:0;color:#08633e}
+.welcome p{color:#718078;font-size:14px;line-height:1.8}
+.title{font-size:19px;margin:26px 0 15px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:white;padding:18px;border-radius:16px;border:1px solid #e5eee7}
+.stat small{color:#78877e}
+.stat strong{display:block;font-size:24px;margin-top:10px;color:#08764b}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.card{background:white;padding:20px 12px;border-radius:18px;border:1px solid #e6eee8;cursor:pointer;text-align:center;transition:.2s}
+.card:active{transform:scale(.96)}
+.icon{font-size:28px;margin-bottom:12px}
+.card b{font-size:14px}
+.card p{font-size:12px;color:#7b8980;margin-bottom:0}
+.notice{background:#e7f3eb;padding:19px;border-radius:16px;border-left:4px solid #08764b;line-height:1.8}
+.page{display:none}
+.page.active{display:block}
+.back{background:#08764b;color:white;padding:12px 20px;border:0;border-radius:10px;margin-top:20px}
+.formbox{background:white;padding:20px;border-radius:17px}
+input,textarea,select{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #dce7df;border-radius:9px;font-size:15px}
+.action{background:#08764b;color:white;border:0;padding:14px;width:100%;border-radius:10px;font-size:15px}
+.prayer{background:white;padding:18px;border-radius:16px}
+.prayer label{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid #eee}
+.prayer input{width:20px;margin:0}
+footer{text-align:center;padding:28px;color:#829087;font-size:12px}
+nav{position:sticky;bottom:0;background:white;border-top:1px solid #e5eee7;display:flex;justify-content:space-around;padding:12px 0}
+nav button{border:0;background:white;color:#176344;font-size:12px}
+nav span{display:block;font-size:20px;margin-bottom:4px}
+@media(min-width:650px){.menu{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<div class="header">
+<div>
+<div class="brand">আস সুন্নাহ সংগঠন</div>
+<div class="sub">ঐক্য • শৃঙ্খলা • দ্বীনি কার্যক্রম</div>
+</div>
+<div class="profile">☾</div>
+</div>
+</header>
+
+<main class="container">
+<section id="home" class="page active">
+<div class="welcome">
+<h2>আসসালামু আলাইকুম</h2>
+<p>আস সুন্নাহ সংগঠনের ডিজিটাল ব্যবস্থাপনায় আপনাকে স্বাগতম।</p>
+<strong>একসাথে এগিয়ে চলি কল্যাণের পথে।</strong>
+</div>
+
+<h3 class="title">সংগঠনের সারসংক্ষেপ</h3>
+<div class="stats">
+<div class="stat"><small>মোট সদস্য</small><strong>—</strong></div>
+<div class="stat"><small>মোট আয়</small><strong>—</strong></div>
+<div class="stat"><small>মোট ব্যয়</small><strong>—</strong></div>
+<div class="stat"><small>নোটিশ</small><strong>—</strong></div>
+</div>
+
+<h3 class="title">প্রধান কার্যক্রম</h3>
+<div class="menu">
+<div class="card" onclick="openPage('register')"><div class="icon">♙</div><b>সদস্য নিবন্ধন</b><p>নতুন সদস্য আবেদন</p></div>
+<div class="card" onclick="openPage('prayer')"><div class="icon">☾</div><b>নামাজের চেকলিস্ট</b><p>দৈনিক নামাজের হিসাব</p></div>
+<div class="card" onclick="openPage('notices')"><div class="icon">▤</div><b>নোটিশ বোর্ড</b><p>গুরুত্বপূর্ণ ঘোষণা</p></div>
+<div class="card" onclick="openPage('accounts')"><div class="icon">৳</div><b>ক্যাশিয়ার প্যানেল</b><p>আয় ও ব্যয়ের হিসাব</p></div>
+<div class="card" onclick="openPage('admins')"><div class="icon">⚙</div><b>অ্যাডমিন প্যানেল</b><p>প্রশাসনিক নিয়ন্ত্রণ</p></div>
+<div class="card" onclick="openPage('about')"><div class="icon">✦</div><b>সংগঠন পরিচিতি</b><p>আমাদের সম্পর্কে</p></div>
+</div>
+
+<h3 class="title">সর্বশেষ নোটিশ</h3>
+<div class="notice">সংগঠনের গুরুত্বপূর্ণ ঘোষণা এখানে প্রকাশিত হবে।</div>
+</section>
+
+<section id="register" class="page">
+<h2>সদস্য নিবন্ধন</h2>
+<div class="formbox">
+<label>সদস্যের নাম</label><input placeholder="আপনার নাম">
+<label>মোবাইল নম্বর</label><input placeholder="মোবাইল নম্বর">
+<label>ঠিকানা</label><textarea placeholder="আপনার ঠিকানা"></textarea>
+<button class="action" onclick="alert('এই ফর্মের ডেটাবেস সংযোগ এখনো করা হয়নি।')">আবেদন জমা দিন</button>
+</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+
+<section id="prayer" class="page">
+<h2>নামাজের চেকলিস্ট</h2>
+<div class="prayer">
+<label>ফজর <input type="checkbox"></label>
+<label>যোহর <input type="checkbox"></label>
+<label>আসর <input type="checkbox"></label>
+<label>মাগরিব <input type="checkbox"></label>
+<label>এশা <input type="checkbox"></label>
+</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+
+<section id="notices" class="page">
+<h2>নোটিশ বোর্ড</h2>
+<div class="notice">এখানে সংগঠনের নোটিশ প্রকাশ করা হবে।</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+
+<section id="accounts" class="page">
+<h2>ক্যাশিয়ার প্যানেল</h2>
+<div class="formbox">
+<label>আয়ের পরিমাণ</label><input type="number" placeholder="টাকার পরিমাণ">
+<label>ব্যয়ের পরিমাণ</label><input type="number" placeholder="টাকার পরিমাণ">
+<button class="action" onclick="alert('আর্থিক ডেটাবেস এখনো যুক্ত হয়নি।')">হিসাব জমা দিন</button>
+</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+
+<section id="admins" class="page">
+<h2>অ্যাডমিন প্যানেল</h2>
+<div class="notice">প্রধান অ্যাডমিনের অনুমতিতে অ্যাডমিন নিয়োগ ও পরিচালনার ব্যবস্থা এখানে যুক্ত হবে।</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+
+<section id="about" class="page">
+<h2>সংগঠন পরিচিতি</h2>
+<div class="notice">আস সুন্নাহ সংগঠন — দ্বীনি ও সামাজিক কল্যাণমূলক কার্যক্রমের একটি উদ্যোগ।</div>
+<button class="back" onclick="openPage('home')">ফিরে যান</button>
+</section>
+</main>
+
+<nav>
+<button onclick="openPage('home')"><span>⌂</span>হোম</button>
+<button onclick="openPage('register')"><span>♙</span>সদস্য</button>
+<button onclick="openPage('notices')"><span>▤</span>নোটিশ</button>
+<button onclick="openPage('about')"><span>✦</span>পরিচিতি</button>
+</nav>
+
+<footer>© 2026 আস সুন্নাহ সংগঠন</footer>
+
+<script>
+function openPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
